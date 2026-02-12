@@ -8,7 +8,7 @@ export const revalidate = 0;
 
 const HomePage = async () => {
   const products = await getProducts({ isFeatured: true });
-  const billboard = await getBillboard("db29ad74-c44c-4a8c-bb4d-4d239079fdfe");
+  const billboard = await getBillboard("62617c07-a860-43c9-8e36-58570d034664");
   return (
     <Container>
       <div className="space-y-10 pb-10">
